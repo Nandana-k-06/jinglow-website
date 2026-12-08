@@ -4,13 +4,12 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>JINGLOW – Spread the Christmas Joy</title>
-<meta name="claude:search" content="Visual demo of JINGLOW, a premium handmade Christmas decor brand homepage with an intro snowfall, a cartoon Santa hero portrait, a sleigh flying across the snow, snowflake cursor, product cards for Christmas tree decor, wreath and snowman candle holder, a hanging bulb light and dark mode switch, and an Instagram contact section.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;600;700&family=Great+Vibes&family=Inter:wght@300;400;500&display=swap" rel="stylesheet">
 <style>
 :root{
-  --green:#0F3D2E; --gold:#C9A961; --cream:#FBF8F0; --white:#FFFDF8;
+  --green:#0F3D2E; --gold:#C9A961; --cream:#FBF8F0;
   --bg:var(--cream); --text:var(--green); --accent:var(--gold); --card:#FFFFFF;
   --serif:'Cormorant Garamond', Georgia, serif; --script:'Great Vibes', cursive; --sans:'Inter', system-ui, sans-serif;
   color-scheme: light;
@@ -19,11 +18,11 @@ body.dark{
   --bg:#07170F; --text:#E9D9A8; --accent:#D4B06A; --card:#0F2A1E;
   color-scheme: dark;
 }
-*{box-sizing:border-box;margin:0;padding:0}
+*{box-sizing:border-box;margin:0;padding:0;cursor:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='32' height='32' viewBox='0 0 32 32'%3E%3Cg fill='none' stroke='%23C9A961' stroke-width='1.4' stroke-linecap='round'%3E%3Cg transform='rotate(0 16 16)'%3E%3Cpath d='M16 16V3M16 7l-3-3M16 7l3-3M16 11l-2.5-2.5M16 11l2.5-2.5'/%3E%3C/g%3E%3Cg transform='rotate(60 16 16)'%3E%3Cpath d='M16 16V3M16 7l-3-3M16 7l3-3M16 11l-2.5-2.5M16 11l2.5-2.5'/%3E%3C/g%3E%3Cg transform='rotate(120 16 16)'%3E%3Cpath d='M16 16V3M16 7l-3-3M16 7l3-3M16 11l-2.5-2.5M16 11l2.5-2.5'/%3E%3C/g%3E%3Cg transform='rotate(180 16 16)'%3E%3Cpath d='M16 16V3M16 7l-3-3M16 7l3-3M16 11l-2.5-2.5M16 11l2.5-2.5'/%3E%3C/g%3E%3Cg transform='rotate(240 16 16)'%3E%3Cpath d='M16 16V3M16 7l-3-3M16 7l3-3M16 11l-2.5-2.5M16 11l2.5-2.5'/%3E%3C/g%3E%3Cg transform='rotate(300 16 16)'%3E%3Cpath d='M16 16V3M16 7l-3-3M16 7l3-3M16 11l-2.5-2.5M16 11l2.5-2.5'/%3E%3C/g%3E%3C/g%3E%3C/svg%3E") 16 16, auto}
 html{scroll-behavior:smooth}
-body{background:var(--bg);color:var(--text);font-family:var(--sans);font-weight:300;line-height:1.75;transition:background .8s ease,color .8s ease;cursor:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='32' height='32' viewBox='0 0 32 32'%3E%3Cg fill='none' stroke='%23C9A961' stroke-width='1.4' stroke-linecap='round'%3E%3Cg transform='rotate(0 16 16)'%3E%3Cpath d='M16 16V3M16 7l-3-3M16 7l3-3M16 11l-2.5-2.5M16 11l2.5-2.5'/%3E%3C/g%3E%3Cg transform='rotate(60 16 16)'%3E%3Cpath d='M16 16V3M16 7l-3-3M16 7l3-3M16 11l-2.5-2.5M16 11l2.5-2.5'/%3E%3C/g%3E%3Cg transform='rotate(120 16 16)'%3E%3Cpath d='M16 16V3M16 7l-3-3M16 7l3-3M16 11l-2.5-2.5M16 11l2.5-2.5'/%3E%3C/g%3E%3Cg transform='rotate(180 16 16)'%3E%3Cpath d='M16 16V3M16 7l-3-3M16 7l3-3M16 11l-2.5-2.5M16 11l2.5-2.5'/%3E%3C/g%3E%3Cg transform='rotate(240 16 16)'%3E%3Cpath d='M16 16V3M16 7l-3-3M16 7l3-3M16 11l-2.5-2.5M16 11l2.5-2.5'/%3E%3C/g%3E%3Cg transform='rotate(300 16 16)'%3E%3Cpath d='M16 16V3M16 7l-3-3M16 7l3-3M16 11l-2.5-2.5M16 11l2.5-2.5'/%3E%3C/g%3E%3C/g%3E%3C/svg%3E") 16 16, auto}
-a,button,.bulb-wrap,.card{cursor:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='32' height='32' viewBox='0 0 32 32'%3E%3Cg fill='none' stroke='%23C9A961' stroke-width='1.4' stroke-linecap='round'%3E%3Cg transform='rotate(0 16 16)'%3E%3Cpath d='M16 16V3M16 7l-3-3M16 7l3-3M16 11l-2.5-2.5M16 11l2.5-2.5'/%3E%3C/g%3E%3Cg transform='rotate(60 16 16)'%3E%3Cpath d='M16 16V3M16 7l-3-3M16 7l3-3M16 11l-2.5-2.5M16 11l2.5-2.5'/%3E%3C/g%3E%3Cg transform='rotate(120 16 16)'%3E%3Cpath d='M16 16V3M16 7l-3-3M16 7l3-3M16 11l-2.5-2.5M16 11l2.5-2.5'/%3E%3C/g%3E%3Cg transform='rotate(180 16 16)'%3E%3Cpath d='M16 16V3M16 7l-3-3M16 7l3-3M16 11l-2.5-2.5M16 11l2.5-2.5'/%3E%3C/g%3E%3Cg transform='rotate(240 16 16)'%3E%3Cpath d='M16 16V3M16 7l-3-3M16 7l3-3M16 11l-2.5-2.5M16 11l2.5-2.5'/%3E%3C/g%3E%3Cg transform='rotate(300 16 16)'%3E%3Cpath d='M16 16V3M16 7l-3-3M16 7l3-3M16 11l-2.5-2.5M16 11l2.5-2.5'/%3E%3C/g%3E%3C/g%3E%3C/svg%3E") 16 16, pointer}
+body{background:var(--bg);color:var(--text);font-family:var(--sans);font-weight:300;line-height:1.75;transition:background .8s ease,color .8s ease}
 img,svg{display:block;max-width:100%}
+a{color:inherit;text-decoration:none}
 
 /* Intro */
 #intro{position:fixed;inset:0;z-index:40;background:#07170F;display:grid;place-items:center;text-align:center;transition:opacity 1s ease,visibility 1s}
@@ -60,13 +59,10 @@ body.dark .bulb{box-shadow:0 0 34px 12px rgba(232,199,121,.85)}
 .eyebrow{font-family:var(--script);font-size:2.2rem;color:var(--accent)}
 h1{font-family:var(--serif);font-weight:600;font-size:clamp(2.6rem,5.5vw,4.8rem);line-height:1.05;margin:.2em 0 .4em;letter-spacing:.01em}
 .lead{max-width:34ch;font-size:1.08rem;opacity:.85}
-.hero-art{position:relative;aspect-ratio:4/5;max-width:520px;width:100%;justify-self:center;border-radius:50% / 46%;background:radial-gradient(circle at 50% 30%,color-mix(in srgb,var(--green) 70%,#1d5a45),var(--green) 70%);border:1px solid var(--accent);padding:14px;box-shadow:0 30px 60px -30px rgba(0,0,0,.45)}
-.hero-art::before{content:"";position:absolute;inset:14px;border-radius:50% / 46%;border:1px solid color-mix(in srgb,var(--accent) 55%,transparent);pointer-events:none}
-.hero-art svg{width:100%;height:100%}
-.santa-bob{animation:bob 3.2s ease-in-out infinite}
-.blink{animation:blink 5s infinite;transform-origin:center;transform-box:fill-box}
-@keyframes bob{0%,100%{transform:translateY(0)}50%{transform:translateY(-8px)}}
-@keyframes blink{0%,92%,100%{transform:scaleY(1)}95%{transform:scaleY(.1)}}
+.hero-figure{display:flex;justify-content:center;align-items:center}
+.santa-img{width:100%;max-width:480px;height:auto;filter:drop-shadow(0 30px 40px rgba(0,0,0,.35));opacity:0;animation:fadeIn 1.2s ease .3s forwards,float 4s ease-in-out 1.5s infinite}
+@keyframes fadeIn{from{opacity:0}to{opacity:1}}
+@keyframes float{0%,100%{transform:translateY(0)}50%{transform:translateY(-10px)}}
 
 /* Quote */
 .quote{text-align:center;padding:9vh 6vw;border-top:1px solid color-mix(in srgb,var(--accent) 35%,transparent);border-bottom:1px solid color-mix(in srgb,var(--accent) 35%,transparent)}
@@ -83,14 +79,14 @@ section{padding:12vh 6vw}
 .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:36px;max-width:1200px;margin:0 auto}
 .card{background:var(--card);border:1px solid color-mix(in srgb,var(--accent) 35%,transparent);padding:16px;transition:transform .6s ease,box-shadow .6s ease;text-align:center}
 .card:hover{transform:translateY(-6px);box-shadow:0 18px 40px -18px rgba(0,0,0,.35)}
-.ph{background:color-mix(in srgb,var(--accent) 12%,var(--card));display:grid;place-items:center;aspect-ratio:4/5;font-size:.78rem;letter-spacing:.18em;text-transform:uppercase;opacity:.9;border:1px dashed color-mix(in srgb,var(--accent) 60%,transparent)}
+.product-img{width:100%;aspect-ratio:4/5;object-fit:cover;display:block}
 .card h3{font-family:var(--serif);font-size:1.55rem;font-weight:600;margin:18px 0 4px}
 .card p{font-size:.9rem;opacity:.75}
 .discover{display:inline-block;margin-top:14px;font-size:.72rem;letter-spacing:.18em;text-transform:uppercase;color:var(--accent);border-bottom:1px solid var(--accent);padding-bottom:2px}
 
 /* About */
 .about{display:grid;grid-template-columns:1fr 1fr;gap:6vw;align-items:center}
-.about .ph{aspect-ratio:1/1}
+.brand-img{width:100%;aspect-ratio:1/1;object-fit:cover;border:1px solid color-mix(in srgb,var(--accent) 35%,transparent)}
 .about h2{font-family:var(--serif);font-size:clamp(2rem,3.6vw,3rem);font-weight:600;line-height:1.15;margin-bottom:20px}
 .about p{opacity:.85;margin-bottom:14px;max-width:52ch}
 
@@ -119,6 +115,7 @@ footer small{grid-column:1/-1;opacity:.6;text-align:center;margin-top:30px;lette
 @media (prefers-reduced-motion:reduce){
   *{animation:none!important;transition:none!important;scroll-behavior:auto!important}
   #intro,#sleigh{display:none}
+  .santa-img{opacity:1}
 }
 </style>
 </head>
@@ -169,33 +166,8 @@ footer small{grid-column:1/-1;opacity:.6;text-align:center;margin-top:30px;lette
       <h1>Crafting Christmas Magic with Love.</h1>
       <p class="lead">Handcrafted decorations that bring warmth, joy and magic to every Christmas celebration.</p>
     </div>
-    <div class="hero-art">
-      <svg viewBox="0 0 300 375" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Cartoon Santa Claus">
-        <g class="santa-bob">
-          <path d="M55 375 Q55 250 150 240 Q245 250 245 375Z" fill="#B3122E"/>
-          <path d="M55 375 Q150 345 245 375 L245 360 Q150 330 55 360Z" fill="#FFFDF8"/>
-          <path d="M150 262 L150 375" stroke="#8E0E24" stroke-width="3" opacity=".5"/>
-          <circle cx="150" cy="300" r="7" fill="#C9A961"/>
-          <circle cx="150" cy="335" r="7" fill="#C9A961"/>
-          <ellipse cx="150" cy="185" rx="62" ry="70" fill="#F7CFA6"/>
-          <path d="M84 190 Q90 290 150 292 Q210 290 216 190 Q226 260 150 300 Q74 260 84 190Z" fill="#FFFDF8"/>
-          <path d="M88 150 Q88 40 170 30 Q226 42 214 150Z" fill="#C8102E"/>
-          <path d="M170 34 Q208 60 210 130" fill="none" stroke="#A30D26" stroke-width="6" opacity=".5"/>
-          <circle cx="182" cy="28" r="18" fill="#FFFDF8"/>
-          <rect x="80" y="134" width="142" height="30" rx="15" fill="#FFFDF8"/>
-          <g class="blink">
-            <circle cx="126" cy="178" r="6" fill="#2A1A10"/>
-            <circle cx="174" cy="178" r="6" fill="#2A1A10"/>
-          </g>
-          <path d="M116 162 Q126 156 134 162" fill="none" stroke="#FFFDF8" stroke-width="3" stroke-linecap="round"/>
-          <path d="M166 162 Q174 156 184 162" fill="none" stroke="#FFFDF8" stroke-width="3" stroke-linecap="round"/>
-          <circle cx="110" cy="204" r="10" fill="#F09A8A" opacity=".6"/>
-          <circle cx="190" cy="204" r="10" fill="#F09A8A" opacity=".6"/>
-          <circle cx="150" cy="200" r="11" fill="#E0573F"/>
-          <ellipse cx="150" cy="222" rx="28" ry="10" fill="#FFFDF8"/>
-          <path d="M136 226 Q150 240 164 226" fill="none" stroke="#8A2A1E" stroke-width="3" stroke-linecap="round"/>
-        </g>
-      </svg>
+    <div class="hero-figure">
+      <img src="santa.png" alt="Cheerful Santa Claus carrying a gift sack" class="santa-img">
     </div>
   </section>
 
@@ -207,14 +179,29 @@ footer small{grid-column:1/-1;opacity:.6;text-align:center;margin-top:30px;lette
       <p>Each piece, made by hand.</p>
     </div>
     <div class="grid">
-      <article class="card"><div class="ph">Product Photo 01</div><h3>Christmas Tree Decor 🎄</h3><p>Short description placeholder.</p><a class="discover" href="#">Discover More</a></article>
-      <article class="card"><div class="ph">Product Photo 02</div><h3>Christmas Wreath 🎄</h3><p>Short description placeholder.</p><a class="discover" href="#">Discover More</a></article>
-      <article class="card"><div class="ph">Product Photo 03</div><h3>Snowman Candle Holder ❄️</h3><p>Short description placeholder.</p><a class="discover" href="#">Discover More</a></article>
+      <article class="card">
+        <img src="product-tree.png" alt="Christmas Tree Decor" class="product-img">
+        <h3>Christmas Tree Decor 🎄</h3>
+        <p>Short description placeholder.</p>
+        <a class="discover" href="#">Discover More</a>
+      </article>
+      <article class="card">
+        <img src="product-wreath.png" alt="Christmas Wreath" class="product-img">
+        <h3>Christmas Wreath 🎄</h3>
+        <p>Short description placeholder.</p>
+        <a class="discover" href="#">Discover More</a>
+      </article>
+      <article class="card">
+        <img src="product-snowman.png" alt="Snowman Candle Holder" class="product-img">
+        <h3>Snowman Candle Holder ❄️</h3>
+        <p>Short description placeholder.</p>
+        <a class="discover" href="#">Discover More</a>
+      </article>
     </div>
   </section>
 
   <section class="about" id="story">
-    <div class="ph">Brand Photograph</div>
+    <img src="brand.png" alt="JINGLOW handmade Christmas decorations" class="brand-img">
     <div>
       <h2>More Than Decorations, A Little Piece of Christmas Magic.</h2>
       <p>Every JINGLOW decoration begins with a simple idea and ends in human hands. Shaped, painted and finished one piece at a time, each creation carries the patience and care of the people who made it.</p>
@@ -225,7 +212,7 @@ footer small{grid-column:1/-1;opacity:.6;text-align:center;margin-top:30px;lette
   <section class="contact" id="contact">
     <h2>Contact Us</h2>
     <p>Follow our creations and send us a message on Instagram.</p>
-    <a class="btn solid" href="https://instagram.com/jinglow" target="_blank" rel="noopener">Contact us on Instagram</a>
+    <a class="btn solid" href="https://instagram.com/YOUR_INSTAGRAM" target="_blank" rel="noopener">Contact us on Instagram</a>
   </section>
 </main>
 
@@ -240,7 +227,7 @@ footer small{grid-column:1/-1;opacity:.6;text-align:center;margin-top:30px;lette
     <li><a href="#contact">Contact Us</a></li>
   </ul>
   <ul>
-    <li><a href="https://instagram.com/jinglow" target="_blank" rel="noopener">Instagram</a></li>
+    <li><a href="https://instagram.com/YOUR_INSTAGRAM" target="_blank" rel="noopener">Instagram</a></li>
   </ul>
   <small>© 2026 JINGLOW. All rights reserved.</small>
 </footer>
@@ -254,7 +241,7 @@ footer small{grid-column:1/-1;opacity:.6;text-align:center;margin-top:30px;lette
   if (!reduce) { setTimeout(function(){ intro.classList.add('hide'); }, 3600); }
   else { intro.classList.add('hide'); }
 
-  /* Theme switch */
+  /* Theme switch (remembered between visits) */
   var b = document.getElementById('bulbSwitch');
   var saved = null;
   try { saved = localStorage.getItem('jinglow-theme'); } catch(e){}
@@ -282,8 +269,7 @@ footer small{grid-column:1/-1;opacity:.6;text-align:center;margin-top:30px;lette
   }
   function draw(){
     x.clearRect(0, 0, W, H);
-    var dark = document.body.classList.contains('dark');
-    var col = dark ? '255,246,220' : '201,169,97';
+    var col = document.body.classList.contains('dark') ? '255,246,220' : '201,169,97';
     for (var i = 0; i < flakes.length; i++){
       var f = flakes[i];
       f.y += f.s; f.d += 0.01; f.x += Math.sin(f.d) * 0.4;
